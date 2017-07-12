@@ -5,16 +5,16 @@
     * openECA installed
     * openLSE installed
   * Modeling and Configuration
-    * EMS export obtained
+    * EMS export obtained, [learn more...](Exporting-from-a-GE-Alstom-EMS.md)
     * Extension file mapping completed
-    * User defined types imported
-    * User defined (input) mappings created
-    * Network Model Editor configured
-    * LSE network model created and pruned
-    * Output measurements created and mapped to LSE network model
-    * LSE network model tested offline
-    * User defined (output) mappings created
-    * openLSE configured with types, mappings, and model
+    * User defined types imported, [learn more...](Importing-the-openLSE-User-Defined-Types-into-openECA.md)
+    * User defined (input) mappings created, [learn more...](Creating-User-Defined-Mappings-for-openLSE.md)
+    * Network Model Editor configured, [learn more...](Configuring-the-openLSE-and-the-Network-Model-Editor.md)
+    * LSE network model created and pruned, [learn more...](Modeling-Procedures.md)
+    * Output measurements created and mapped to LSE network model, [learn more...](Modeling-Procedures.md)
+    * LSE network model tested offline, [learn more...](Modeling-Procedures.md)
+    * User defined (output) mappings created, [learn more...](Creating-User-Defined-Mappings-for-openLSE.md)
+    * openLSE configured with types, mappings, and model, [learn more...](Configuring-the-openLSE-and-the-Network-Model-Editor.md)
     * openLSE restarted
 
 * Dependencies
