@@ -1,7 +1,5 @@
 ### openLSE
 
-[Downloads](Downloads.md)
-
 * Milestone Checklist
   * Installations
     * openECA installed
