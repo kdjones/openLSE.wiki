@@ -10,3 +10,7 @@ To import these user defined types into openECA, you will need to modify a file 
 * `LSE EstimatorOutput`
 * `LSE PerforanceMetrics`
 * `LSE NullOutput`
+
+_A screenshot of the `Manage Data Structures` tab_:
+
+ [[images/manage-data-structures.png]]
