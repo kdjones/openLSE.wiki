@@ -11,4 +11,5 @@ First, obtain the `*.pattern` files from [here](https://github.com/kdjones/linea
 * `xf` (_Transformer_)
 * `xfmr` (_Transformer Bank_)
 * `tapty` (_Transformer Tap_)
+
 Then, work with your EMS Engineering team to obtain an export from habitat. You should end up with a `*.csv` formatted text file for each of the above listed records. 
