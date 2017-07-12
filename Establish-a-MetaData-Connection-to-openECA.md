@@ -7,4 +7,4 @@ before a metadata connection can be established.
 Once configured, a metadata connection can be established by simply selecting
 `openECA --> Connect` as shown in the picture below:
 
-[Establishing a MetaData Connection to openECA](images/nme-openeca-connect.png)
+[[images/nme-openeca-connect.png]]
