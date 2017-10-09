@@ -1,0 +1,1 @@
+This is for creating user defined mappings for the Measurement Sampler
