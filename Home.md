@@ -1,5 +1,5 @@
 ### openLSE
-[Downloads](https://github.com/kdjones/openLSE/wiki/Downloads)
+
 #### About
 _openLSE_ is open source, positive sequence and three-phase linear state estimator for real-time synchrophasor data.
 Structurally it contains a service wrapper for the core algorithms, a console app for monitoring and debugging
@@ -16,8 +16,9 @@ for synchrophasor application commercialization.
   * [_openECA_](https://github.com/GridProtectionAlliance/openECA/releases) should be installed and configured before installing and configuring the _openLSE_
   * Next, install [_openLSE_](Installing-openLSE)
 
-#### How-To Guides
+#### How-To
   * How to [establish a MetaData connection to openECA](Establish-a-MetaData-Connection-to-openECA) with the Network Model Editor
+  * How to [create a model collection file](Creating-a-Model-Collection-File)
   
 * Milestone Checklist
   * Modeling and Configuration
@@ -35,6 +36,6 @@ for synchrophasor application commercialization.
     * openLSE restarted
 
 * Dependencies
-  * [Synchrophasor Analytics](https://github.com/kdjones/linear-state-estimator)
+  * [Synchrophasor Analytics](https://github.com/kdjones/lse)
   * [openECA](https://github.com/GridProtectionAlliance/openECA)
   * [Grid Solutions Framework](https://github.com/GridProtectionAlliance/gsf)
