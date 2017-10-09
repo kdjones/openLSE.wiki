@@ -1,13 +1,14 @@
 ### openLSE
 [Downloads](https://github.com/kdjones/openLSE/wiki/Downloads)
 
+* Installation
+  * [_openECA_](https://github.com/GridProtectionAlliance/openECA/releases) should be installed and configured before installing and configuring the _openLSE_
+  * Next, install [_openLSE_](Installing-openLSE)
+
 * How-To Guides
   * How to [establish a MetaData connection to openECA](Establish-a-MetaData-Connection-to-openECA) with the Network Model Editor
   
 * Milestone Checklist
-  * Installations
-    * openECA installed
-    * openLSE installed
   * Modeling and Configuration
     * EMS export obtained, [learn more...](Exporting-from-a-GE-Alstom-EMS)
     * Extension file mapping completed

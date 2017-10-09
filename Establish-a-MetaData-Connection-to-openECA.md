@@ -9,6 +9,6 @@ Once configured, a metadata connection can be established by simply selecting
 [[images/nme-openeca-connect.png]]
 
 Once a connection is established, the metadata can be refreshed by selecting
-`openEcA --> Refresh Meta Data`. This operation will be necessary if new
+`openECA --> Refresh Meta Data`. This operation will be necessary if new
 measurements are created by the `Network Model Editor` and the freshly minted
 GUIDS need to be mapped to the network model.
