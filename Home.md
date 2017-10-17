@@ -16,7 +16,9 @@ for synchrophasor application commercialization.
   * [_openECA_](https://github.com/GridProtectionAlliance/openECA/releases) should be installed and configured before installing and configuring the _openLSE_
   * Next, install [_openLSE_](Installing-openLSE)
 
- 
+#### Procedures
+  * [Deployment Procedure](Deployment-Procedure)
+
 #### How-To
   * How to [establish a MetaData connection to openECA](Establish-a-MetaData-Connection-to-openECA) with the Network Model Editor
   * How to [create a model collection file](Creating-a-Model-Collection-File)
@@ -36,9 +38,6 @@ for synchrophasor application commercialization.
     * openLSE configured with types, mappings, and model, [learn more...](Configuring-the-openLSE-and-the-Network-Model-Editor)
     * openLSE restarted
 
-#### Procedures
-  * [Deployment Procedure](Deployment-Procedure)
-	
 #### Dependencies
   * [Synchrophasor Analytics](https://github.com/kdjones/lse)
   * [openECA](https://github.com/GridProtectionAlliance/openECA)
