@@ -3,7 +3,6 @@
 To import these user defined types into openECA, you can use the openECA Client. From the top-level menu, 
 navigate to _Data Management_ and _Import Data_.
 
-
  [[images/client-import-user-defined-types.png]]
  
 Under the UDT file section, click _Browse_ and select the desired file.

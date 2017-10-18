@@ -1,6 +1,6 @@
 [INITIAL SKELETON DRAFT]
 ### Building the Initial Network Model
-1. (For GE-Alstom EMS Users) Use the provided pattern files and the hdbexport utility to [export the first model version](Exporting-from-a-GE-Alstom-EMS.md).
+1. (For GE-Alstom EMS Users) Use the provided pattern files and the hdbexport utility to [export the first model version](Exporting-from-a-GE-Alstom-EMS).
 2. [Create](Creating-a-Model-Collection-File.md) an *.xml model collection file 
 3. Using the Network Model Editor, import the model collection file to initiate the build sequence.
 4. Get a cup of coffee
