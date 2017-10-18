@@ -1,8 +1,8 @@
 ### High Level Deployment Procedure
 
-* Install openECA
-* Connect PMU Data streams to openECA
-* Configure openECA for openLSE
+* [Install openECA](https://github.com/GridProtectionAlliance/openECA)
+* [Connect PMU Data streams to openECA](Connecting-PMU-Data-Streams-to-openECA)
+* _Configure openECA for openLSE_
   * [Import LSE User Defined Types into openECA](Importing-the-openLSE-User-Defined-Types-into-openECA)
   * Create/Import LSE User Defined Mappings
   * Generate/Export _UserDefinedMappings.ecamap_ for the Network Model Editor
