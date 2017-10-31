@@ -1,7 +1,7 @@
 The _Network Model Editor_ has the ability to establish a metadata connection 
 with openECA over GEP in order to read and create measurements. The connection
 string specifying the IP address, port number, and interface of the openECA server 
-[must be set appropriately](Configuring-the-Network-Model-Editor-for-Modeling) 
+[must be set appropriately](Configure-the-Network-Model-Editor-for-Modeling) 
 before a metadata connection can be established.
 Once configured, a metadata connection can be established by simply selecting
 _openECA_, _Connect_ or `Ctrl+Shift+C` as shown in the picture below:
