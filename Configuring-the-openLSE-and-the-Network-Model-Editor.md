@@ -14,7 +14,11 @@ installation directory.
 
 [[images/nme-exe-config-show.png]]
 
-There is only a single setting, `ConnectionString`, that must be set. The `ConnectionString` defines the IP 
+There is only a single setting, `ConnectionString`, that must be set. 
+
+[[images/nme-exe-config-edit.png]]
+
+The `ConnectionString` defines the IP 
 address, port number, and interface of the openECA Server. If the _Network Model Editor_ was installed on 
 the same machine as openECA and the openECA is publishing from its default port (6190) then this setting 
 does not require modification. This step can be executed at any time during the deployment process.
