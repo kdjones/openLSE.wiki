@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "pages", "pages", "{C799D08B-D467-412D-A971-B434A1792BAC}"
+	ProjectSection(SolutionItems) = preProject
+		..\Configuring-the-openLSE-and-the-Network-Model-Editor.md = ..\Configuring-the-openLSE-and-the-Network-Model-Editor.md
+		..\Connecting-PMU-Data-Streams-to-openECA.md = ..\Connecting-PMU-Data-Streams-to-openECA.md
+		..\Creating-a-Model-Collection-File.md = ..\Creating-a-Model-Collection-File.md
+		..\Creating-User-Defined-Mappings-for-openLSE.md = ..\Creating-User-Defined-Mappings-for-openLSE.md
+		..\Creating-User-Defined-Mappings-for-the-Measurement-Sampler.md = ..\Creating-User-Defined-Mappings-for-the-Measurement-Sampler.md
+		..\Deployment-Procedure.md = ..\Deployment-Procedure.md
+		..\Downloads.md = ..\Downloads.md
+		..\Establish-a-MetaData-Connection-to-openECA.md = ..\Establish-a-MetaData-Connection-to-openECA.md
+		..\Exporting-from-a-GE-Alstom-EMS.md = ..\Exporting-from-a-GE-Alstom-EMS.md
+		..\Home.md = ..\Home.md
+		..\How-to-Completely-Remove-openLSE-from-Your-Machine.md = ..\How-to-Completely-Remove-openLSE-from-Your-Machine.md
+		..\Importing-the-openLSE-User-Defined-Types-into-openECA.md = ..\Importing-the-openLSE-User-Defined-Types-into-openECA.md
+		..\Installing-openLSE.md = ..\Installing-openLSE.md
+		..\Modeling-Procedure.md = ..\Modeling-Procedure.md
+		..\Working-with-the-Built-In-Measurement-Sampler.md = ..\Working-with-the-Built-In-Measurement-Sampler.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "downloads", "downloads", "{0C5F2FCD-0FA3-4835-8744-E30C3D4060F1}"
+	ProjectSection(SolutionItems) = preProject
+		..\downloads\LseUserDefinedTypes.ecaidl = ..\downloads\LseUserDefinedTypes.ecaidl
+		..\downloads\pattern-files.zip = ..\downloads\pattern-files.zip
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "images", "images", "{A8E8D21F-A5B5-4A79-A1F5-11BA6201ED65}"
+	ProjectSection(SolutionItems) = preProject
+		..\images\client-import-user-defined-types.png = ..\images\client-import-user-defined-types.png
+		..\images\client-read-udt-file.png = ..\images\client-read-udt-file.png
+		..\images\client-select-udt-file-browse.png = ..\images\client-select-udt-file-browse.png
+		..\images\manage-data-structures.png = ..\images\manage-data-structures.png
+		..\images\nme-create-status-flags.png = ..\images\nme-create-status-flags.png
+		..\images\nme-launch-empty.png = ..\images\nme-launch-empty.png
+		..\images\nme-load-extension-file.png = ..\images\nme-load-extension-file.png
+		..\images\nme-model-loaded.png = ..\images\nme-model-loaded.png
+		..\images\nme-offline-setup-initialize.png = ..\images\nme-offline-setup-initialize.png
+		..\images\nme-open-xml-network-model.png = ..\images\nme-open-xml-network-model.png
+		..\images\nme-openeca-connect.png = ..\images\nme-openeca-connect.png
+		..\images\nme-prune-by-voltage-level.png = ..\images\nme-prune-by-voltage-level.png
+		..\images\nme-retain-voltage-level.png = ..\images\nme-retain-voltage-level.png
+		..\images\nme-sample-captured.png = ..\images\nme-sample-captured.png
+		..\images\nme-sampler-start.png = ..\images\nme-sampler-start.png
+		..\images\nme-sampler-take-sample.png = ..\images\nme-sampler-take-sample.png
+		..\images\nme-save-xml-network-model.png = ..\images\nme-save-xml-network-model.png
+		..\images\nme-selected-sample-for-lse.png = ..\images\nme-selected-sample-for-lse.png
+		..\images\nme-selected-sample-save.png = ..\images\nme-selected-sample-save.png
+		..\images\nme-shortcut.png = ..\images\nme-shortcut.png
+		..\images\nme-voltage-level-prune-success.png = ..\images\nme-voltage-level-prune-success.png
+		..\images\openlse-setup-00-run.png = ..\images\openlse-setup-00-run.png
+		..\images\openlse-setup-01.png = ..\images\openlse-setup-01.png
+		..\images\openlse-setup-02-eula.png = ..\images\openlse-setup-02-eula.png
+		..\images\openlse-setup-03-custom.png = ..\images\openlse-setup-03-custom.png
+		..\images\openlse-setup-04-finish.png = ..\images\openlse-setup-04-finish.png
+		..\images\openlse-setup-05-verify.png = ..\images\openlse-setup-05-verify.png
+		..\images\openLSE.png = ..\images\openLSE.png
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
