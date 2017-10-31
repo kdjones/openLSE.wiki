@@ -31,9 +31,9 @@ For the `extension` files, you will need to create placeholder files if you have
 created your mapping information yet. Note that this mapping is conceptually 
 different than the *user defined mappings* needed by openECA. The placeholder 
 files will require headers but can otherwise be empty. 
-Headers can be found in the pattern files [here](https://github.com/kdjones/linear-state-estimator/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern).
-* [`cb_extension`](https://github.com/kdjones/linear-state-estimator/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/cb_extension.pattern) (_Circuit Breaker_)
-* [`ln_extension`](https://github.com/kdjones/linear-state-estimator/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/ln_extension.pattern) (_Line Segment_)
-* [`nd_extension`](https://github.com/kdjones/linear-state-estimator/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/nd_extension.pattern) (_Node_)
-* [`cp_extension`](https://github.com/kdjones/linear-state-estimator/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/cp_extension.pattern) (_Shunt_)
-* [`xf_extension`](https://github.com/kdjones/linear-state-estimator/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/xf_extension.pattern) (_Transformer_)
+Headers can be found in the pattern files [here](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern).
+* [`cb_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/cb_extension.pattern) (_Circuit Breaker_)
+* [`ln_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/ln_extension.pattern) (_Line Segment_)
+* [`nd_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/nd_extension.pattern) (_Node_)
+* [`cp_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/cp_extension.pattern) (_Shunt_)
+* [`xf_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/xf_extension.pattern) (_Transformer_)
