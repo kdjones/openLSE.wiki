@@ -46,13 +46,13 @@ The way to tell if you need to modify is simple. For the first two mappings, the
 this will be populated with all of the GUIDs required for that array. You can temporarily modify this with the following 
 FILTER statements:
 
-		ECA StatusWords AllStatusWords {
-			Values: { FILTER ActiveMeasurements WHERE SignalType='FLAG' }
-		}
+	ECA StatusWords AllStatusWords {
+		Values: { FILTER ActiveMeasurements WHERE SignalType='FLAG' }
+	}
 
-		ECA Digitals AllDigitals {
-			Values: { FILTER ActiveMeasurements WHERE SignalType='DIGI' }
-		}
+	ECA Digitals AllDigitals {
+		Values: { FILTER ActiveMeasurements WHERE SignalType='DIGI' }
+	}
 
 You will want to make sure to not use these blanket statements when running the real-time service in production. For 
 _PerformanceMetrics_, you will see that a modification is needed if the mappings are `Undefined`. You can simply replace
