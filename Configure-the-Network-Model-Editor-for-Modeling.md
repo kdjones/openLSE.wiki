@@ -3,7 +3,7 @@ Before the _Network Model Editor_ can be used for the complete modeling process,
 establish a meta-data connection with the openECA. This is done by modifying the application config file.
 
 #### Modifying the Config File
-The config file for the _Network Model Editor_, `NetworkModelEditor.exe.config` located in the _openLSE_ 
+The config file for the _Network Model Editor_, `NetworkModelEditor.exe.config`, is located in the _openLSE_ 
 installation directory. 
 
 [[images/nme-exe-config-show.png]]
