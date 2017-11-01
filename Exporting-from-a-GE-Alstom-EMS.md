@@ -21,5 +21,6 @@ text file for each of the above listed records.
 
 [[images/hdb-export.png]]
 
+#### Next Steps
 Once you have exported these files, you need to create a _Model Collection File_ that can be read by the _Network Model 
 Editor_. You can find instructions [here](Creating-a-Model-Collection-File).

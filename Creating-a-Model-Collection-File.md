@@ -26,10 +26,10 @@ collection of absolute paths to each of the files. An example model collection f
 
 You will need to add the full path to each file inside the appropriate XML tags. 
 The tags are associated with each of the required EMS records. 
-The `extension` files contain measurement mapping information the network model. 
-For the `extension` files, you will need to create placeholder files if you haven't 
-created your mapping information yet. Note that this mapping is conceptually 
-different than the *user defined mappings* needed by openECA. The placeholder 
+The _extension_ files contain measurement mapping information the network model. 
+For the _extension_ files, you will need to create placeholder files if you haven't 
+[created your mapping information yet](Create-Extension-Files-for-Mapping-Measurements-to-the-Model). Note that this mapping is conceptually 
+different than the _user defined mappings_ needed by openECA. The placeholder 
 files will require headers but can otherwise be empty. 
 Headers can be found in the pattern files [here](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern).
 * [`cb_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/cb_extension.pattern) (_Circuit Breaker_)
