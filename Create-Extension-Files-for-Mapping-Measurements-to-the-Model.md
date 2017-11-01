@@ -20,56 +20,60 @@ mapping measurements to the model:
 The files are `*.csv` format files where the column headers are defined like the `*.pattern` files in the above links.
 The following descriptions explain the meaning of each field in the extension files.
 
-* `cb_extension`
-	* `#record cb` - Always `CB`.
-	* `%SUBSCRIPT` - The integer index of the associated `CB` record as it exists in the hdbexport.
-	* `id_cb` - The string identifier of the associated `CB` record as it exists in the hdbexport.
-	* `id_st` - The string identifier of the parent substation of the associated `CB` record as it exists in the hdbexport.
-	* `open_device` - The `DeviceAcronym` of the PMU that measures the digital signal containing the breaker status.
-	* `open_historian_id` - The GUID of the digital measurement that contains the breaker status.
-	* `open_bit_position` - The bit position, as a string, as defined [here](https://github.com/kdjones/lse/blob/master/Source/Libraries/SynchrophasorAnalytics/Measurements/BreakerStatusBit.cs)
-* `cp_extension`
-	* `#record cp` - Always `CP`.
-	* `%SUBSCRIPT` - The integer index of the associated `CP` record as it exists in the hdbexport.
-	* `id_cp` - The string identifier of the associated `CP` record as it exists in the hdbexport.
-	* `id_st` - The string identifier of the parent substation of the associated `CP` record as it exists in the hdbexport.
-	* `nd_device` - The `DeviceAcronym` of the PMU that measurements the current phasor of the shunt.
-	* `nd_historian_id_magnitude` - The GUID of the current phasor magnitude measurement.
-	* `nd_historian_id_angle` - The GUID of the current phasor angle measurement.
-* `ln_extension`
-	* `#record ln` - Always `LN`.
-	* `%SUBSCRIPT` - The integer index of the associated `LN` record as it exists in the hdbexport.
-	* `id_ln` - The string identifer of the associated `LN` record as it exists in the hdbexport.
-	* `id_line` - The string identifier of the parent transmission line of the associated `LN` record as it exists in the hdbexport.
-	* `id_dv` - The string identifier of the parent division of the associated `LN` record as it exists in the hdbexport.
-	* `nd_device` - The `DeviceAcronym` of the PMU that measures the _FROM_ side of the line segment. `Undefined` if none.
-	* `nd_historian_id_magnitude` - The GUID of the current flow phasor magnitude measurement of the _FROM_ side. `Undefined` if none.
-	* `nd_historian_id_angle` - The Guid of the current flow phasor angle measurement of the _FROM_ side. `Undefined` if none.
-	* `znd_device` - The `DeviceAcronym` of theh PMU that measures the _TO_ side of the line segment. `Undefined` if none.
-	* `znd_historian_id_magnitude` - The GUID of the current flow phasor magnitude measurement of the _TO_ side. `Undefined` if none.
-	* `znd_historian_id_angle` - The Guid of the current flow phasor angle measurement of the _TO_ side. `Undefined` if none.
-* `nd_extension`
-	* `#record nd` - Always `ND`.
-	* `%SUBSCRIPT` 
-	* `id_st`
-	* `id_nd` 
-	* `nd_device` 
-	* `nd_historian_id_magnitude`
-	* `nd_historian_id_angle`
-* `xf_extension`
-	* `#record xf`
-	* `%SUBSCRIPT`
-	* `id_xf`
-	* `id_xfmr`
-	* `id_st`
-	* `nd_device`
-	* `nd_historian_id_magnitude`
-	* `nd_historian_id_angle`
-	* `znd_device`
-	* `znd_historian_id_magnitude`
-	* `znd_historian_id_angle`
-	* `tap_device`
-	* `tap_historian_id`
+#### `cb_extension`
+* `#record cb` - Always `CB`.
+* `%SUBSCRIPT` - The integer index of the associated `CB` record as it exists in the hdbexport.
+* `id_cb` - The string identifier of the associated `CB` record as it exists in the hdbexport.
+* `id_st` - The string identifier of the parent substation of the associated `CB` record as it exists in the hdbexport.
+* `open_device` - The `DeviceAcronym` of the PMU that measures the digital signal containing the breaker status.
+* `open_historian_id` - The GUID of the digital measurement that contains the breaker status.
+* `open_bit_position` - The bit position, as a string, as defined [here](https://github.com/kdjones/lse/blob/master/Source/Libraries/SynchrophasorAnalytics/Measurements/BreakerStatusBit.cs)
+
+#### `cp_extension`
+* `#record cp` - Always `CP`.
+* `%SUBSCRIPT` - The integer index of the associated `CP` record as it exists in the hdbexport.
+* `id_cp` - The string identifier of the associated `CP` record as it exists in the hdbexport.
+* `id_st` - The string identifier of the parent substation of the associated `CP` record as it exists in the hdbexport.
+* `nd_device` - The `DeviceAcronym` of the PMU that measurements the current phasor of the shunt.
+* `nd_historian_id_magnitude` - The GUID of the current phasor magnitude measurement.
+* `nd_historian_id_angle` - The GUID of the current phasor angle measurement.
+
+#### `ln_extension`
+* `#record ln` - Always `LN`.
+* `%SUBSCRIPT` - The integer index of the associated `LN` record as it exists in the hdbexport.
+* `id_ln` - The string identifer of the associated `LN` record as it exists in the hdbexport.
+* `id_line` - The string identifier of the parent transmission line of the associated `LN` record as it exists in the hdbexport.
+* `id_dv` - The string identifier of the parent division of the associated `LN` record as it exists in the hdbexport.
+* `nd_device` - The `DeviceAcronym` of the PMU that measures the _FROM_ side of the line segment. `Undefined` if none.
+* `nd_historian_id_magnitude` - The GUID of the current flow phasor magnitude measurement of the _FROM_ side. `Undefined` if none.
+* `nd_historian_id_angle` - The Guid of the current flow phasor angle measurement of the _FROM_ side. `Undefined` if none.
+* `znd_device` - The `DeviceAcronym` of theh PMU that measures the _TO_ side of the line segment. `Undefined` if none.
+* `znd_historian_id_magnitude` - The GUID of the current flow phasor magnitude measurement of the _TO_ side. `Undefined` if none.
+* `znd_historian_id_angle` - The Guid of the current flow phasor angle measurement of the _TO_ side. `Undefined` if none.
+
+#### `nd_extension`
+* `#record nd` - Always `ND`.
+* `%SUBSCRIPT` - The integer index of the associated `ND` record as it exists in the hdbexport.
+* `id_st` - The string identifier of the parent substation of the associated `ND` record as it exists in the hdbexport.
+* `id_nd` - The string identifier of the `ND` record as it exists in the hdbexport.
+* `nd_device` - The `DeviceAcronym` of the PMU that measures the voltage phasor of the node.
+* `nd_historian_id_magnitude` - The GUID of the voltage phasor magnitude measurement.
+* `nd_historian_id_angle` - The GUID of the voltage phasor angle measurement.
+
+#### `xf_extension` 
+* `#record xf` - Always `XF`.
+* `%SUBSCRIPT` - The integer index of the associated `XF` record as it exists in the hdbexport.
+* `id_xf` - The string identifier of the associated `XF` record as it exists in the hdbexport.
+* `id_xfmr` - The string identifier of the parent transformer bank of the associated `XF` record as it exists in the hdbexport.
+* `id_st` - The string identifier of the parent substation of the associated `XF` record as it exists in the hdbexport.
+* `nd_device` - The `DeviceAcronym` of the PMU that measures the _FROM_ side of the line segment. `Undefined` if none.
+* `nd_historian_id_magnitude` - The GUID of the current flow phasor magnitude measurement of the _FROM_ side. `Undefined` if none.
+* `nd_historian_id_angle`- The Guid of the current flow phasor angle measurement of the _FROM_ side. `Undefined` if none
+* `znd_device` - The `DeviceAcronym` of theh PMU that measures the _TO_ side of the transformer. `Undefined` if none.
+* `znd_historian_id_magnitude` - The GUID of the current flow phasor magnitude measurement of the _TO_ side. `Undefined` if none.
+* `znd_historian_id_angle` - The Guid of the current flow phasor angle measurement of the _TO_ side. `Undefined` if none.
+* `tap_device` - The `DeviceAcronym` of the PMU device that measures the curren tap setting.
+* `tap_historian_id` - The GUID of the tap setting measurement.
 
 
 
