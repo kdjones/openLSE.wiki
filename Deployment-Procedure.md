@@ -11,15 +11,18 @@
 * [Configure the openLSE for Operation](Configure-the-openLSE-for-Operation)
 * Restart the openLSE service and check the openECA Manager and Console for data.
 
-#### Extra Steps for Grafana
+#### Deploying Grafana for Dashboard Visualization
 
 * [Install openHistorian](https://github.com/GridProtectionAlliance/openHistorian)
 * Establish GEP Subscription to openHistorian from openECA
-* Install Grafana
-* Install openHistorian Grafana Plugin
+* [Install Grafana](https://grafana.com/get)
+* [Install openHistorian Grafana Plugin](https://grafana.com/plugins/gridprotectionalliance-openhistorian-datasource)
 * Import Default Performance Metrics Dashboard
 
-#### Extra Steps for Downstream Systems
+#### Forwarding Results
+The default architecture of the _openLSE_ returns all computed results to _openECA_ via a GEP connection. GEP is the recommended
+protocol for moving computed LSE results away from openECA. The Subscriber can specifically request only the results using the
+FILTER statement in the Connection String by adding the following validator to the clause:
 
-* Create an Output Stream to share results
+	Device LIKE %LSE!%
 

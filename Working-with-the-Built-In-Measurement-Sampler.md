@@ -8,3 +8,6 @@ There are two mechanisms that can be used to import measurement samples:
 
 1. By opening an XML _measurement sample file_ that had previously been saved.
 2. By directly capturing a frame off the wire from openECA.
+
+### Creating Measurement Mapping Files
+[Need examples]
