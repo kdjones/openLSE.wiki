@@ -75,7 +75,14 @@ The following descriptions explain the meaning of each field in the extension fi
 * `tap_device` - The `DeviceAcronym` of the PMU device that measures the curren tap setting.
 * `tap_historian_id` - The GUID of the tap setting measurement.
 
+##### Notes
+* You can create one or all of the extension files for mapping to the network model. Due to observability requirements, you must at least create and import either the node or shunt extension files. 
+* You are not required to have each original record present in the extension files - only those which have at least one associated measurement.
 
+### Next Steps
+After you have created the extension files you can set them aside until later in the [modeling procedure](Modeling-Procedure) when 
+you [import the mappings into the network model](Importing-Extension-Files-into-the-Network-Model). For now, the next step is to
+[build the initial network model](How-to-Build-the-Initial-Network-Model).
 
 
 
