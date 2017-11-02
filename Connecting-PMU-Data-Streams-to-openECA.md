@@ -17,3 +17,6 @@ The process for this involves using the _PMU Connection Tester_ that ships with 
 a connection with the target device(s) and save both a configuration file and a connection file. These
 two files can then be imported into openECA using the _Devices_: _Add Phasor Device Wizard_ menu. More
 detailed instructions for this procedure can be found [here](https://github.com/GridProtectionAlliance/openPDC/wiki).
+
+### Next Steps
+* [Install openLSE (Service, Console, and Network Model Editor)](Installing-openLSE)

@@ -16,3 +16,6 @@ The `ConnectionString` defines the IP
 address, port number, and interface of the openECA Server. If the _Network Model Editor_ was installed on 
 the same machine as openECA and the openECA is publishing from its default port (6190) then this setting 
 does not require modification. This step can be executed at any time during the deployment process.
+
+### Next Steps
+* [Build the Network Model](Modeling-Procedure)

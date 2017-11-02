@@ -10,7 +10,7 @@ tool that can act as an _openECA_ server.
 The core estimation algorithms were developed by Kevin Jones as a student at Virginia Tech under the auspices of
 a DOE Technology Demonstration project from 2009 through 2013. The algorithm and offline modeling and analysis tool
 were contually refined and then later integrated with the _openECA_ as part of another DOE sponsored initiative
-for synchrophasor application commercialization.
+for synchrophasor application commercialization that run from 2015 through 2017.
 
 ### Installation
   * [_openECA_](https://github.com/GridProtectionAlliance/openECA/releases) should be installed and configured before installing and configuring the _openLSE_

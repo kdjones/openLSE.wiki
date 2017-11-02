@@ -37,3 +37,6 @@ Headers can be found in the pattern files [here](https://github.com/kdjones/lse/
 * [`nd_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/nd_extension.pattern) (_Node_)
 * [`cp_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/cp_extension.pattern) (_Shunt_)
 * [`xf_extension`](https://github.com/kdjones/lse/tree/master/Source/Libraries/SynchrophasorAnalytics/Hdb/Scripts/Pattern/xf_extension.pattern) (_Transformer_)
+
+### Next Steps
+* [Create _Extension Files_ for Mapping Measurements to the Model](Create-Extension-Files-for-Mapping-Measurements-to-the-Model)

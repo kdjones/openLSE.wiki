@@ -43,7 +43,6 @@ or keep.
 This is repeated for each record that is wished to be kept. After all records to be kept have been selected, the second step is executed.
 The second step is performed by going to _Utilities_, _Model Actions_, _Prune by XX_ where _XX_ is the record type you are pruning by.
 
-
 [[images/nme-prune-by-voltage-level.png]]
 
 After bulk pruning, save a copy of the file.

@@ -29,3 +29,6 @@ To verify that the service is running, you can utilize the openLSE Console. You 
 messages for a successfully installation since no configuration currently exists.
 
 [[images/openlse-setup-05-verify.png]]
+
+### Next Steps
+* [Configure the Network Model Editor for Modeling](Configure-the-Network-Model-Editor-for-Modeling)
