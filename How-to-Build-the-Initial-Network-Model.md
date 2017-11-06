@@ -8,7 +8,7 @@ _Network Model Editor_.
 The first step is to import the model collection file. You do this with _File_, _Open_, _Hdb Export List File_. 
 Note that TVA should use a specific loader for this task due to an abnormal modeling convention.
 
-[[images/nme-open-model-collection-file]]
+[[images/nme-open-model-collection-file.png]]
 
 This will automatically initiate a model build process that can take up to several minutes depending on the size
 of the original network model.
