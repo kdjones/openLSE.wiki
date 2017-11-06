@@ -79,6 +79,6 @@ in this process. This process is executed with _Utilities_, _Model Actions_, _Pr
 This concludes the initial model build process. Save a copy of your model.
 
 ### Next Steps
-You have two options for proceeding. You can either begin the [testing and validation of your model]() with the measurement sampler
+You have two options for proceeding. You can either begin the [testing and validation of your model](How-to-Work-With-the-Built-In-Offline-Analysis-Tool) with the measurement sampler
 and offline analysis built into the _Network Model Editor_ (recommended) or you can continue the modeling process and 
-[create the meta data for the output measurements]() in openECA.
+[create the meta data for the output measurements](How-to-Create-Output-Measurement-MetaData-in-openECA) in openECA.
