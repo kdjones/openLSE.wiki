@@ -20,17 +20,6 @@ for synchrophasor application commercialization that run from 2015 through 2017.
   * [Deployment Procedure](Deployment-Procedure)
   * [Modeling Procedure](Modeling-Procedure)
 
-### How-To
-  * How to [establish a MetaData connection to openECA](Establish-a-MetaData-Connection-to-openECA) with the Network Model Editor
-  * How to [create a model collection file](Creating-a-Model-Collection-File)
-
-
-* User defined types imported, [learn more...](Importing-the-openLSE-User-Defined-Types-into-openECA)
-* User defined (input) mappings created, [learn more...](Creating-User-Defined-Mappings-for-openLSE)
-* User defined (input) mappings created, [learn more...](Creating-User-Defined-Mappings-for-the-Measurement-Sampler)
-* User defined (output) mappings created, [learn more...](Creating-User-Defined-Mappings-for-openLSE)
-* openLSE restarted
-
 ### Dependencies
   * [Synchrophasor Analytics](https://github.com/kdjones/lse)
   * [openECA](https://github.com/GridProtectionAlliance/openECA)
